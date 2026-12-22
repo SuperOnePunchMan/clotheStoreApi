@@ -17,7 +17,7 @@ def list_products(category: ProductCategory | None = None, size: ProductSize | N
 def get_product(product_id: int, db: Session = Depends(get_db)):
     return ctl.get_product(product_id, db)
 
-@router.post("", response_model=ProductRead, status_code=status.HTTP_201_CREATED)
+@router.post("/product", response_model=ProductRead, status_code=status.HTTP_201_CREATED)
 def create_product(payload: ProductCreate, db: Session = Depends(get_db), admin=Depends(get_current_admin)):
     return ctl.create_product(payload, db)
 

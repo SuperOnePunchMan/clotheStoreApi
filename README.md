@@ -23,7 +23,7 @@ Run `pytest`. The tests describe intended success and error behavior. Unfinished
 
 - [ ] `auth_controller.py` — registration, login, and profile; unlocks `tests/test_auth.py`.
 - [ ] `api/deps.py` — JWT user lookup and admin RBAC; unlocks authenticated routes across the suite.
-- [ ] `product_controller.py` — filtering and admin CRUD; unlocks `tests/test_products.py`.
+- [ ] `product_controller.py` — filtering and admin CRUD(create,); unlocks `tests/test_products.py`.
 - [ ] `cart_controller.py` — add/update/remove/clear and stock checks; unlocks `tests/test_cart.py`.
 - [ ] `order_controller.py` — checkout, ownership, status transitions, and cancellation restock; unlocks `tests/test_orders.py`.
 
